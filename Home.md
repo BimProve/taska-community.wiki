@@ -1,6 +1,6 @@
 # Taska for integrators and developers
 
-Taska is a BIM issue tracker that runs inside Autodesk Revit, Autodesk Navisworks and the standalone Taska desktop app.
+Taska is a BIM Collaboration Infrastructure that runs inside Autodesk Revit, Autodesk Navisworks and the standalone Taska desktop app.
 This wiki is for people who **connect other software to Taska**: scripts, Dynamo or pyRevit tools, internal services
 and AI assistants.
 
