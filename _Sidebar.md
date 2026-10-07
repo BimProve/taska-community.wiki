@@ -19,7 +19,7 @@
 - [Deletions and Confirmations](4.3-API-Deletions-and-Confirmations)
 - [Projects](4.4-API-Projects)
 - [Issues](4.5-API-Issues)
-- [Trash](4.6-API-Trash)
+- [Recycle Bin](4.6-API-Recycle-Bin)
 - [Comments](4.7-API-Comments)
 - [Attachments](4.8-API-Attachments)
 - [Views](4.9-API-Views)
