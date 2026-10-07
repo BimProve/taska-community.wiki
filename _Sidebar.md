@@ -8,7 +8,6 @@
 **2. Concepts**
 - [Hosts and Discovery](2.1-Hosts-and-Discovery)
 - [Integration Keys and Scopes](2.2-Integration-Keys-and-Scopes)
-- [Backends](2.3-Backends)
 
 **3. Team and Permissions**
 - [Members and Roles](3.1-Members-and-Roles)
