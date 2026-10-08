@@ -41,4 +41,3 @@
 - [FAQ](6.1-FAQ)
 - [Troubleshooting](6.2-Troubleshooting)
 - [Logs and Support](6.3-Logs-and-Support)
-- [Release Notes](6.4-Release-Notes)
