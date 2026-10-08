@@ -27,7 +27,6 @@
 - [Users and Profile](4.11-API-Users-and-Profile)
 - [Members and Roles](4.12-API-Members-and-Roles)
 - [Activity and Inbox](4.13-API-Activity-and-Inbox)
-- [Dashboard](4.14-API-Dashboard)
 - [Cookbook](4.15-API-Cookbook)
 
 **5. AI Assistants (MCP)**
