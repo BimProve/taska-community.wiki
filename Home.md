@@ -33,7 +33,7 @@ handed out.
 ## Contents
 
 1. **Getting Started** — [Overview](1.1-Overview) · [Installation](1.2-Installation) · [Quick Start](1.3-Quick-Start)
-2. **Concepts** — [Hosts and Discovery](2.1-Hosts-and-Discovery) · [Integration Keys and Scopes](2.2-Integration-Keys-and-Scopes) · [Backends](2.3-Backends)
+2. **Concepts** — [Hosts and Discovery](2.1-Hosts-and-Discovery) · [Integration Keys and Scopes](2.2-Integration-Keys-and-Scopes)
 3. **Team and Permissions** — [Members and Roles](3.1-Members-and-Roles) · [Permissions Reference](3.2-Permissions-Reference)
 4. **Public API** — [Basics](4.1-API-Basics) · [Conventions](4.2-API-Conventions) · [Deletions and Confirmations](4.3-API-Deletions-and-Confirmations) ·
    [Projects](4.4-API-Projects) · [Issues](4.5-API-Issues) · [Recycle Bin](4.6-API-Recycle Bin) · [Comments](4.7-API-Comments) ·
